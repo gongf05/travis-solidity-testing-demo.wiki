@@ -2,6 +2,8 @@
 
 ## details: https://www.npmjs.com/package/solidity-coverage
 
+## https://github.com/sc-forks/solidity-coverage/blob/master/docs/faq.md#continuous-integration-installing-metacoin-on-travisci-with-coveralls
+
 1. In `truffle.js`, add network settings:
 
 ```
