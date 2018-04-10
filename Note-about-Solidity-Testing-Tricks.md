@@ -1,5 +1,7 @@
 # Test Solidity Code without launching testRPC explicitly!
 
+## details: https://www.npmjs.com/package/solidity-coverage
+
 1. In `truffle.js`, add network settings:
 
 ```
